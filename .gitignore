@@ -224,3 +224,6 @@ __marimo__/
 # Project secrets and local API cache
 .env
 data.json
+
+items.json
+data_*.json
